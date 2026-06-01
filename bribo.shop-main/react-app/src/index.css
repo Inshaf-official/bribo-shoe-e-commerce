@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@400;700&family=Inter:wght@400;500;700&family=Space+Mono:wght@400;700&family=Syncopate:wght@700&family=Outfit:wght@300;400;500&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #080808;
+  --color-bg2: #0f0f0f;
+  --color-bg3: #161616;
+  --color-bg4: #1e1e1e;
+  --color-border: #2a2a2a;
+  --color-border2: #3a3a3a;
+  --color-text: #f5f5f5;
+  --color-text2: #aaaaaa;
+  --color-text3: #555555;
+  --color-white: #ffffff;
+  
+  --font-brand: 'Syncopate', sans-serif;
+  --font-heading: 'Antonio', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-price: 'Space Mono', monospace;
+  --font-meta: 'Outfit', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  
+  button {
+    cursor: pointer;
+  }
+  
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--color-border2); border-radius: 2px; }
+  
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
+
+@layer utilities {
+  .hero-radial-bg {
+    background: radial-gradient(1200px 500px at 10% -10%, rgba(255,255,255,0.03), transparent), 
+                radial-gradient(1100px 500px at 90% -10%, rgba(255,255,255,0.02), transparent);
+  }
+  
+  /* Reusable Typography Classes */
+  .font-brand {
+    font-family: var(--font-brand);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+  }
+  
+  .font-heading {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  .font-price {
+    font-family: var(--font-price);
+  }
+  
+  .font-meta {
+    font-family: var(--font-meta);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+}

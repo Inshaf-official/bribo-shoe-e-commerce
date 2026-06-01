@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BRIBO-SHOP · Products</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav>
+  <div class="nav-inner">
+    <a class="brand-logo" href="index.html">
+      <img src="fotor-20250910234550.png" alt="Bribo logo"/>
+      BRIBO.SHOP
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a id="whBtn" class="nav-wa" href="https://wa.me/918891529943" target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-9.9 17.6L.5 23.5l5.6-1.9A11.5 11.5 0 1 0 12 .5Zm6.7 16.7c-.3.9-1.7 1.6-2.4 1.6-.6 0-1.3.2-4.4-1.2-3.7-1.6-6-5.6-6.2-5.9-.2-.3-1.5-2-1.5-3.8s1-2.7 1.4-3.1c.3-.4.8-.6 1.1-.6h.8c.3 0 .6 0 .8.6.3.7 1.1 2.6 1.2 2.8.1.3.2.6 0 1-.2.4-.3.6-.6 1-.3.3-.6.6-.2 1.1.4.6 1.7 2.7 3.7 3.6 2 .9 2 .6 2.4.3.4-.3 1-.9 1.3-1.2.3-.4.6-.3 1-.2.4.1 2.5 1.2 2.9 1.4.4.3.7.4.8.6.1.2.1 1.1-.2 2Z"/></svg>
+        WhatsApp
+      </a>
+      <button class="btn-nav-cart" id="cartBtn">
+        Cart
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══ BREADCRUMB ═══ -->
+<div class="breadcrumb">
+  <a href="index.html">Home</a>
+  <span>›</span>
+  <a href="products.html">Products</a>
+  <span>›</span>
+  <span style="color:var(--text2)">Air Max Pro Phantom</span>
+</div>
+
+<!-- ═══ PRODUCT SECTION ═══ -->
+<div class="product-wrapper">
+
+  <!-- IMAGE COLUMN -->
+  <div class="image-column">
+    <div class="image-stage">
+      <span class="img-tag">New Drop</span>
+      <span class="img-badge-stock">In Stock</span>
+      <img class="product-img" id="mainImg" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=85" alt="Nike Air Max Pro Phantom"/>
+    </div>
+    <div class="thumbs" id="thumbsRow">
+      <div class="thumb active" data-src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=85">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=160&q=60" alt="View 1"/>
+      </div>
+      <div class="thumb" data-src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=85">
+        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=160&q=60" alt="View 2"/>
+      </div>
+      <div class="thumb" data-src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=85">
+        <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=160&q=60" alt="View 3"/>
+      </div>
+    </div>
+  </div>
+
+  <!-- INFO COLUMN -->
+  <div class="info-column" id="productContainer">
+
+    <!-- Header -->
+    <div>
+      <div class="product-brand">Nike · Running Series</div>
+      <h1 class="product-name">Air Max Pro<br/>Phantom</h1>
+      <p class="product-sub">Engineered mesh upper with React foam cushioning. Monochrome execution crafted for the discerning sole.</p>
+    </div>
+
+    <!-- Rating -->
+    <div class="rating-row">
+      <div class="stars">
+        <span class="star">★</span>
+        <span class="star">★</span>
+        <span class="star">★</span>
+        <span class="star">★</span>
+        <span class="star empty">★</span>
+      </div>
+      <span class="rating-txt">4.2</span>
+      <span class="rdot"></span>
+      <span class="rating-txt">284 reviews</span>
+      <span class="rdot"></span>
+      <span class="verified">Verified</span>
+    </div>
+
+    <!-- Price -->
+    <div>
+      <div class="price-label">Price</div>
+      <div class="price-row">
+        <span class="price-currency">₹</span>
+        <span class="price-main">7,999</span>
+        <span class="price-original">₹10,499</span>
+      </div>
+      <div class="price-pill">Save ₹2,500 · 24% Off</div>
+      <div class="price-meta">
+        <span class="stock-dot"></span>
+        Free delivery &nbsp;·&nbsp; No-questions returns &nbsp;·&nbsp; COD available
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Size Selector -->
+    <div>
+      <div class="size-header">
+        <span class="block-label" style="margin-bottom:0">Select Size</span>
+        <span class="size-guide-link">Size Guide ↗</span>
+      </div>
+      <div class="size-grid" id="sizeGrid"></div>
+    </div>
+
+    <!-- Quantity -->
+    <div>
+      <div class="block-label">Quantity</div>
+      <div class="qty-control">
+        <button class="qty-btn" id="qtyDec" aria-label="Decrease quantity">−</button>
+        <span class="qty-val" id="qtyVal">1</span>
+        <button class="qty-btn" id="qtyInc" aria-label="Increase quantity">+</button>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-row">
+      <button class="btn-add" id="addToCartBtn">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 01-8 0"/>
+        </svg>
+        Add to Cart
+      </button>
+      <button class="btn-wa" id="waOrderBtn" aria-label="Order via WhatsApp">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 .5a11.5 11.5 0 0 0-9.9 17.6L.5 23.5l5.6-1.9A11.5 11.5 0 1 0 12 .5Zm6.7 16.7c-.3.9-1.7 1.6-2.4 1.6-.6 0-1.3.2-4.4-1.2-3.7-1.6-6-5.6-6.2-5.9-.2-.3-1.5-2-1.5-3.8s1-2.7 1.4-3.1c.3-.4.8-.6 1.1-.6h.8c.3 0 .6 0 .8.6.3.7 1.1 2.6 1.2 2.8.1.3.2.6 0 1-.2.4-.3.6-.6 1-.3.3-.6.6-.2 1.1.4.6 1.7 2.7 3.7 3.6 2 .9 2 .6 2.4.3.4-.3 1-.9 1.3-1.2.3-.4.6-.3 1-.2.4.1 2.5 1.2 2.9 1.4.4.3.7.4.8.6.1.2.1 1.1-.2 2Z"/>
+        </svg>
+        WhatsApp
+      </button>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Features -->
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <div class="feature-text">
+          <strong>7-Day Returns</strong>
+          <span>Hassle-free policy</span>
+        </div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📦</div>
+        <div class="feature-text">
+          <strong>PAN-India Delivery</strong>
+          <span>3–5 business days</span>
+        </div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">✅</div>
+        <div class="feature-text">
+          <strong>100% Authentic</strong>
+          <span>Brand verified stock</span>
+        </div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💳</div>
+        <div class="feature-text">
+          <strong>COD Available</strong>
+          <span>Pay on delivery</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /info-column -->
+</div><!-- /product-wrapper -->
+
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">
+        <img src="fotor-20250910234550.png" alt=""/>
+        BRIBO.SHOP
+      </div>
+      <p class="footer-desc">Premium sneakers delivered across India. Authenticity guaranteed on every pair.</p>
+      <span class="footer-badge">PAN-India Delivery</span>
+    </div>
+    <div class="footer-col">
+      <strong>Explore</strong>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <strong>Social</strong>
+      <a href="https://www.instagram.com/bribo.online?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://facebook.com/yourhandle" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://wa.me/918891529943" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+  <div class="footer-copy">
+    <span>© 2025 BRIBO.SHOP · All rights reserved</span>
+    <span>Made with care in Kerala</span>
+  </div>
+</footer>
+
+
+<!-- ═══ OVERLAY ═══ -->
+<div class="drawer-overlay" id="drawerOverlay"></div>
+
+<!-- ═══ CART DRAWER ═══ -->
+<div class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping cart">
+  <div class="drawer-head">
+    <span class="drawer-title">YOUR BAG</span>
+    <button class="drawer-close" id="closeCart" aria-label="Close cart">✕</button>
+  </div>
+  <div class="drawer-body" id="cartItems">
+    <div class="cart-empty">Your bag is empty.</div>
+  </div>
+  <div class="drawer-foot">
+    <div class="drawer-total-row">
+      <span>Total</span>
+      <strong id="cartTotal">₹0</strong>
+    </div>
+    <button class="btn-drawer-wa" id="checkoutBtn">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-9.9 17.6L.5 23.5l5.6-1.9A11.5 11.5 0 1 0 12 .5Zm6.7 16.7c-.3.9-1.7 1.6-2.4 1.6-.6 0-1.3.2-4.4-1.2-3.7-1.6-6-5.6-6.2-5.9-.2-.3-1.5-2-1.5-3.8s1-2.7 1.4-3.1c.3-.4.8-.6 1.1-.6h.8c.3 0 .6 0 .8.6.3.7 1.1 2.6 1.2 2.8.1.3.2.6 0 1-.2.4-.3.6-.6 1-.3.3-.6.6-.2 1.1.4.6 1.7 2.7 3.7 3.6 2 .9 2 .6 2.4.3.4-.3 1-.9 1.3-1.2.3-.4.6-.3 1-.2.4.1 2.5 1.2 2.9 1.4.4.3.7.4.8.6.1.2.1 1.1-.2 2Z"/></svg>
+      Order via WhatsApp
+    </button>
+    <button class="btn-drawer-clear" id="clearCartBtn">Clear Cart</button>
+  </div>
+</div>
+
+<!-- ═══ TOAST ═══ -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
